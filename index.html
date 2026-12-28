@@ -20,15 +20,132 @@ footer{border-top:1px solid var(--line);background:#fff;padding:26px 22px;color:
 
 .journeys{margin:0 0 64px;padding:28px;background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.journey-intro{max-width:760px}.journey-intro h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;font-weight:500;letter-spacing:-.035em;margin:0 0 8px}.journey-intro p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}.journey-empty{margin:22px 0;padding:22px;border:1px dashed #cbd5e2;border-radius:10px;background:#fbfcfe}.journey-empty strong{display:block;font-size:15px;margin-bottom:5px}.journey-empty p{font-size:12px;line-height:1.6;color:var(--muted);margin:0}.journey-form{margin-top:20px;max-width:760px}.journey-form h3{font-size:17px;margin:0 0 5px}.journey-form>p{font-size:12px;color:var(--muted);line-height:1.6;margin:0 0 15px}.journey-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 13px}.journey-form label{display:block;font-size:11px;font-weight:800;margin:12px 0 6px}.journey-form input,.journey-form select,.journey-form textarea{width:100%;padding:11px;border:1px solid #dce3ed;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:12px}.journey-form textarea{min-height:100px;resize:vertical}.journey-consent{display:flex!important;align-items:flex-start;gap:9px;font-weight:600!important;line-height:1.5;margin:16px 0!important}.journey-consent input{width:auto;margin-top:2px}.journey-note{font-size:10px!important;color:var(--muted);line-height:1.55}.journey-status{font-size:12px;margin-top:12px;color:var(--green);font-weight:750}.journey-submit{margin-top:8px}.journey-close{display:inline-grid;place-items:center;width:40px;height:40px;border:0;border-radius:8px;background:#f1f3f7;color:var(--ink);font-size:22px;line-height:1}
 @media(max-width:620px){.journeys{padding:18px}.journey-fields{grid-template-columns:1fr}.journey-intro h2{font-size:26px}}
+
+
+/* Human-designed editorial refresh: visual styles only */
+:root{
+  --ink:#242b27;
+  --muted:#69716a;
+  --blue:#35564b;
+  --blue-dark:#263f36;
+  --accent:#e7ece5;
+  --paper:#f8f7f2;
+  --white:#fffefa;
+  --line:#deded4;
+  --soft:#f0f0e9;
+  --green:#426a52;
+  --shadow:none;
+}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;letter-spacing:0}
+a{color:var(--blue)}
+.topbar{background:var(--paper);backdrop-filter:none;border-bottom:1px solid var(--line);padding-top:17px;padding-bottom:17px}
+.brand{font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:600;letter-spacing:-.025em;color:var(--ink)}
+.brand span{color:var(--blue)}
+.brand-mark{width:auto;height:auto;margin-right:8px;border-radius:0;background:transparent;color:var(--blue);font-family:Georgia,serif;font-size:19px}
+.navlinks{gap:25px}
+.navlinks a{font-size:13px;font-weight:600;color:#4f5b52}
+.navlinks a:hover{color:var(--blue-dark);text-decoration:underline;text-underline-offset:4px}
+.nav-cta{border-radius:2px;background:var(--blue);padding:10px 15px;font-size:12px;font-weight:700}
+.nav-cta:hover{background:var(--blue-dark)}
+.hero{background:#eeefe8;border-bottom:1px solid var(--line);padding:76px 22px 68px}
+.hero-inner{max-width:1120px}
+.eyebrow{color:#65766a;font-size:11px;font-weight:700;letter-spacing:.1em}
+.eyebrow:before{width:18px;height:1px;background:#65766a}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(44px,6vw,66px);font-weight:400;letter-spacing:-.04em;line-height:1.06;color:#252d28}
+.hero p{color:#59645c;font-size:16px;line-height:1.8}
+.btn{border-radius:2px;padding:12px 17px;font-weight:700;transition:background .15s,border-color .15s}
+.btn:hover{transform:none}
+.btn-primary{background:var(--blue);border-color:var(--blue)}
+.btn-primary:hover{background:var(--blue-dark)}
+.btn-secondary{border-color:#aeb8ad;color:var(--blue-dark)}
+.btn-secondary:hover{background:#e4e9e1}
+.hero-small{color:#687269}
+.wrap{max-width:1120px}
+.stats{background:var(--white);border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;margin:26px 0 42px}
+.stat{padding:19px 22px}
+.stat strong{font-family:Georgia,'Times New Roman',serif;font-size:29px;font-weight:500;letter-spacing:-.03em;color:#2e4338}
+.stat span{font-size:10px;font-weight:700;letter-spacing:.07em;color:#737b72}
+.section-head{margin:43px 0 18px}
+.section-head h2,.modal h2,.journey-intro h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.025em;color:#28332c}
+.section-head h2{font-size:30px}
+.section-head p{font-size:13px;color:#69736b}
+.interest-grid{gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.interest{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:var(--white);box-shadow:none;padding:16px;min-height:94px}
+.interest:hover,.interest.active{border-color:var(--line);background:#edf0e9;box-shadow:inset 0 -3px 0 var(--blue)}
+.interest .emoji{font-size:17px;margin-bottom:9px}
+.interest strong{font-size:12px;font-weight:700;color:#303a33}
+.directory-tabs{gap:0;border-bottom:1px solid var(--line);padding-bottom:0}
+.directory-tab{border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:#59645c;padding:11px 13px;font-size:12px;font-weight:650}
+.directory-tab:hover,.directory-tab.active{border-color:var(--blue);background:transparent;color:var(--blue-dark)}
+.directory-tab.special,.directory-tab.special:hover{background:transparent;border-bottom-color:#9b684b;color:#8a563c}
+.toolbar{background:var(--white);border:1px solid var(--line);border-radius:2px;padding:17px;box-shadow:none}
+.searchbox{border:1px solid #d8d9cf;border-radius:2px;background:#fffefa}
+.searchbox input{font-size:13px}
+.filters select,.filters input{border:1px solid #d8d9cf;border-radius:2px;background:#fffefa;color:#39453c;font-size:12px}
+.small-btn{border:1px solid #d8d9cf;border-radius:2px;background:transparent;color:#4e5a50;font-weight:650}
+.small-btn.active{background:#e8ede5;color:var(--blue-dark);border-color:#aab8aa}
+.results{gap:0 22px;margin-top:17px}
+.card{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:19px 4px 18px;min-height:260px;transition:background .15s}
+.card:hover{border-color:#bfc7bb;box-shadow:none;background:rgba(255,254,250,.62)}
+.pill{background:#e9ede6;color:#425b4b;border-radius:2px;padding:5px 7px;font-size:9px;font-weight:700;letter-spacing:.025em}
+.save{border:1px solid #d9dbd1;border-radius:2px;background:transparent;color:#657067}
+.save.saved{color:#9a4c4c;background:#f5eae6;border-color:#dfc5bc}
+.card h3{font-family:Georgia,'Times New Roman',serif;font-size:19px;font-weight:500;letter-spacing:-.015em;line-height:1.25;color:#28342c;margin:13px 0 6px}
+.org{font-size:11px;font-weight:700;color:#59665c}
+.desc{font-size:12px;line-height:1.7;color:#667168}
+.meta{background:#f0f0e9;border-radius:2px;color:#59645a;font-size:10px;padding:5px 7px}
+.cardbottom{border-top:1px solid #e7e6dd;padding-top:12px}
+.cardbottom a{color:var(--blue);font-size:11px;font-weight:750}
+.difficulty{color:#788077}
+.empty{background:var(--white);border:1px dashed #c7cbbf;border-radius:2px}
+.resource-grid{gap:0 18px}
+.resource{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:17px 3px}
+.resource .resource-icon{font-size:17px}
+.resource h3{font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:500;color:#303b33}
+.resource p{font-size:12px;line-height:1.7;color:#667168}
+.resource-tag{color:var(--green);font-size:10px;font-weight:700}
+.journeys{background:var(--white);border:1px solid var(--line);border-radius:2px;box-shadow:none;padding:30px}
+.journey-intro h2{font-size:31px}
+.journey-intro p,.journey-form>p{color:#667168;line-height:1.75}
+.journey-empty{border:1px dashed #c7cbbf;border-radius:2px;background:#f8f7f2}
+.journey-form input,.journey-form select,.journey-form textarea,.modal select{border:1px solid #d8d9cf;border-radius:2px;background:#fffefa}
+.journey-form label,.modal label{font-weight:700;color:#39453c}
+.journey-close{border-radius:2px;background:#eeefe8}
+footer{background:#eeefe8;border-top:1px solid var(--line);color:#69736b}
+footer strong{color:#303b33}
+.modal-backdrop{background:rgba(31,39,32,.58)}
+.modal{border-radius:3px;box-shadow:0 12px 35px rgba(25,32,25,.16)}
+.modal-result{border:0;border-top:1px solid var(--line);border-radius:0}
+.close{border-radius:2px;background:#eeefe8}
+@media(max-width:900px){.results{gap:0 17px}}
+@media(max-width:620px){
+ .topbar{padding:12px 15px}
+ .brand{font-size:17px}
+ .hero{padding:48px 18px 44px}
+ .hero h1{font-size:43px}
+ .stats{margin-top:18px}
+ .interest-grid{gap:0}
+ .directory-tabs{padding-bottom:0}
+ .results{gap:0}
+ .card{min-height:0;padding:17px 3px}
+ .journeys{padding:19px}
+ .journey-intro h2{font-size:27px}
+}
+
+
+/* Keep the existing header typography; use a simpler sans-serif style for listings. */
+.card h3{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;font-weight:650;letter-spacing:0;line-height:1.4;color:var(--ink)}
+.org{font-weight:600}
+.desc{font-size:12px;line-height:1.6}
 </style></head><body>
-<nav class="topbar"><div class="brand"><span class="brand-mark">B</span>Bay Area <span>Opportunities</span></div><div class="navlinks"><a href="#directory">Explore</a><a href="#interests">Interests</a><a href="#student-resources">Student resources</a><a href="#student-journeys">Student journeys</a><button class="nav-cta" onclick="openFinder()">Find my match ↗</button></div></nav>
+<nav class="topbar"><div class="brand">Bay Area <span>Opportunities</span></div><div class="navlinks"><a href="#directory">Explore</a><a href="#interests">Interests</a><a href="#student-journeys">Student journeys</a><button class="nav-cta" onclick="openFinder()">Find my match ↗</button></div></nav>
 <header class="hero"><div class="hero-inner"><div class="eyebrow">A student-built opportunity directory</div><h1>Find a next step<br>worth taking.</h1><p>Explore internships, research, volunteering, competitions, and programs across the Bay Area and beyond. Start with an interest, search the directory, or build a shortlist that fits you.</p><div class="hero-actions"><button class="btn btn-primary" onclick="openFinder()">Find opportunities for me ↗</button><button class="btn btn-secondary" onclick="document.getElementById('directory').scrollIntoView({behavior:'smooth'})">Browse all listings ↓</button></div><div class="hero-small">A starting point for your search. Always confirm current eligibility and deadlines with the official organization.</div></div></header>
 <main class="wrap"><section class="stats"><div class="stat"><strong id="statTotal">—</strong><span>OPPORTUNITIES & RESOURCES</span></div><div class="stat"><strong id="statCategories">—</strong><span>AREAS TO EXPLORE</span></div><div class="stat"><strong id="statSaved">0</strong><span>YOUR SAVED PICKS · THIS BROWSER</span></div></section>
 <section id="interests"><div class="section-head"><div><h2>Start with an interest</h2><p>Choose a field to see related listings in the directory.</p></div></div><div class="interest-grid" id="interestGrid"></div></section>
 <section id="directory"><div class="section-head"><div><h2>Opportunity directory</h2><p>Browse by type or use the search and filters to narrow your list.</p></div></div>
 <div class="directory-tabs" role="group" aria-label="Opportunity categories"><button class="directory-tab active" data-view="all">All opportunities</button><button class="directory-tab" data-view="research">Research</button><button class="directory-tab" data-view="internships">Internships & jobs</button><button class="directory-tab" data-view="volunteer">Volunteering</button><button class="directory-tab" data-view="competitions">Competitions</button><button class="directory-tab" data-view="summer">Summer programs</button><button class="directory-tab" data-view="saved">♡ Saved</button><button class="directory-tab special" data-view="match">Find my match ↗</button></div>
 <div class="toolbar"><label class="searchbox"><span>⌕</span><input id="search" type="search" placeholder="Search AI, law, biology, paid, summer…" autocomplete="off"><button class="small-btn" id="clearSearch" type="button">Clear</button></label><div class="filters"><select id="category"><option value="">All career interests</option></select><select id="grade"><option value="">All grade levels</option></select><select id="type"><option value="">All opportunity types</option></select><select id="paid"><option value="">Any cost / pay</option></select><select id="location"><option value="">All locations</option></select></div><div class="toolbar-bottom"><div id="count" class="result-count" aria-live="polite"></div><div class="small-actions"><button class="small-btn" id="savedOnly">♡ Saved only</button><select id="sort" class="small-btn" aria-label="Sort results"><option value="relevance">Sort: Relevance</option><option value="az">Name: A–Z</option><option value="category">Career interest</option></select><button class="small-btn" id="reset">Reset filters</button></div></div></div><section id="results" class="results"></section></section>
-<section class="resources" id="student-resources"><div class="section-head"><div><h2>Make the most of an opportunity</h2><p>Practical starting points for taking the next step.</p></div></div><div class="resource-grid"><article class="resource"><div class="resource-icon">✉️</div><h3>Contact a mentor</h3><p>Learn how to write a clear, respectful cold email to a professor, researcher, or organization.</p><span class="resource-tag">Outreach guide</span></article><article class="resource"><div class="resource-icon">📄</div><h3>Build a student résumé</h3><p>Turn classes, projects, volunteering, and activities into concise experience descriptions.</p><span class="resource-tag">Résumé basics</span></article><article class="resource"><div class="resource-icon">🔬</div><h3>Explore research</h3><p>Start with a focused question, learn the basics of a field, and look for a mentor or structured program.</p><span class="resource-tag">Research starter</span></article><article class="resource"><div class="resource-icon">🗓️</div><h3>Track applications</h3><p>Save listings in this browser and check each official page for deadlines, requirements, and updates.</p><span class="resource-tag">Planning tip</span></article></div></section>
 <section class="journeys" id="student-journeys"><div class="journey-intro"><h2>Student Journeys</h2><p>Every student's path looks different. This section will share real experiences from students navigating high school opportunities, projects, internships, research, and college or career exploration.</p></div><div class="journey-empty"><strong>Be the first to share your journey.</strong><p>There are no student stories published yet. If you'd like to contribute, you can submit your experience below. Every submission is reviewed privately before anything is considered for publication.</p></div><form class="journey-form" id="journeyForm" action="https://formspree.io/f/xqpbwnpy" method="POST"><h3>Share your experience</h3><p>Share only what you're comfortable sharing. Optional details can be left blank.</p><input type="hidden" name="_subject" value="New Student Journey submission — Bay Area Opportunities"><div class="journey-fields"><div><label for="journeyDisplay">Name or display name (optional)</label><input id="journeyDisplay" name="display_name_optional" maxlength="60" placeholder="First name, initials, or anonymous"></div><div><label for="journeyGrad">High school graduation year</label><select id="journeyGrad" name="graduation_year"><option value="">Select a year</option><option>2026</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option><option>2031</option><option>Other / prefer not to say</option></select></div><div><label for="journeyField">Area of interest</label><input id="journeyField" name="intended_field" maxlength="100" placeholder="e.g. computer science, biology, law"></div><div><label for="journeyPath">College, career path, or current goal (optional)</label><input id="journeyPath" name="college_or_pathway" maxlength="120" placeholder="Share only if comfortable"></div><div><label for="journeyGpa">GPA (optional; self-reported)</label><input id="journeyGpa" name="gpa_self_reported_optional" maxlength="30" placeholder="Optional"></div></div><label for="journeyActivities">Activities, projects, opportunities, or experiences</label><textarea id="journeyActivities" name="activities_and_experiences" maxlength="3000" required placeholder="What have you tried? What did you learn? What would you tell another student?"></textarea><label for="journeyAdvice">Advice for other students (optional)</label><textarea id="journeyAdvice" name="advice_for_students" maxlength="2000" placeholder="What do you wish you had known?"></textarea><label class="journey-consent"><input type="checkbox" name="permission_for_private_review" value="Yes — I confirm this is my own experience and agree to private review." required><span>I confirm this is my own experience and agree to have it reviewed privately and then published. </span></label><p class="journey-note">Please do not include your phone number, home address, student ID, private contact details, or other sensitive information. Submissions are reviewed before publication and are not automatically posted.</p><button class="btn btn-primary journey-submit" type="submit" id="journeySubmit">Submit for review</button><div class="journey-status" id="journeyStatus" role="status" aria-live="polite"></div></form></section>
 
 </main><footer><div class="footinner"><div><strong>Bay Area Opportunities</strong><br>A student-built directory to help students discover their next step.</div><div>Listings are a starting point, not a guarantee of current availability or eligibility. Program dates, age and grade rules, costs, and deadlines can change. Always confirm details on the official organization website before applying. A listing is not an endorsement.</div></div></footer>
